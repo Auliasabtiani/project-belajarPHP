@@ -1,0 +1,39 @@
+<html>
+<head>
+    <title>Praktikum 5-4 Id Selector</title>
+    <style type="text/css">
+
+    h1{
+        font-weight:bold;
+        font-style:italic;
+    }
+    #para1{
+        font-size:24px;
+        color:red;
+    }
+
+    #para1 > span {
+        font-size:24px;
+        color:blue;
+        text-decoration:underline;
+        text-transform:uppercase;
+    }
+
+    #para2{
+        color:blue;
+        font-size:20px;
+        background-color:red;
+        text-align:center;
+    }
+
+    </style>
+</head>
+
+<body>
+    <h1>Demo CSS menggunakan ID Selector</h1>
+    <hr>
+    <p id="para1">Teks ini dibuat pada paragraf <span>dengan id "para1"</span></p>
+    <p id="para2">Teks ini dibuat pada paragraf <span>dengan id "para2"</span></p>
+    <p>Teks ini dibuat pada paragraf tampa id</p>
+</body>
+</html>

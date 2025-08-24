@@ -1,0 +1,45 @@
+body
+{
+    background-color:#CCCCCC;
+}
+p{
+    line-height:35px;
+}
+h1{
+    font-family:impact;
+    font-weight:bold;
+    text-shadow:5px 5px 3px gray;
+}
+
+font.font1{
+    font-family:verdana;
+    text-shadow:5px 3px 3px gray;
+    font-weight:bold;
+}
+span#span1{
+    color:orange;
+}
+
+span#span2{
+    color:red;
+}
+
+font.font2{
+    font-family:verdana;
+    font-size:62px;
+    text-shadow:5px 3px 3px gray;
+}
+
+font.font2 > span {
+    color:white;
+}
+
+font.font3 {
+    color:gray;
+}
+
+font.font3 > span {
+    color:black;
+    text-decoration:underline;
+}
+

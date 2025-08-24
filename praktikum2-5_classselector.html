@@ -1,0 +1,74 @@
+<html>
+<head>
+    <title>class Selector</title>
+    <style>
+        .class_table {
+            border:1px solid black;
+            width:100%;
+            background:#CCCCCC;
+            box-shadow:3px 3px 6px 1px gray;
+
+        }
+        .class_table > caption {
+            font-size:18px;
+            font-weight:bold;
+            color:orange;
+            background-color:red;
+
+        }
+
+        .class_tr_heading
+        {
+            background-color:blue;
+        }
+        .class_tr_heading > th
+        {
+            color:white;
+            text-transform:uppercase;
+
+        }
+        .class_tr {
+            color:red;
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1>Demo Class Selector</h1>
+    <hr>
+    <table class="class_table">
+        <caption>Daftar Harga Jeep Cherokee</caption>
+        <tr class="class_tr_heading">
+            <th>No</th>
+            <th>Seri/Model</th>
+            <th>Kapasitas</th>
+            <th>Harga (&plusmn;)</th>
+        </tr>
+        <tr class="class_tr">
+            <td>1</td>
+            <td>Cherokee Sporty 4.0 M/T</td>
+            <td>4000</td>
+            <td>Rp. 105.000.000,00</td>
+        </tr>
+        <tr class="class_tr">
+            <td>2</td>
+            <td>Cherokee Limited 4.0 M/T</td>
+            <td>4000</td>
+            <td>Rp. 115.000.000,00</td>
+        </tr>
+        <tr class="class_tr">
+            <td>3</td>
+            <td>Cherokee Country 4.0 M/T</td>
+            <td>4000</td>
+            <td>Rp. 135.000.000,00</td>
+        </tr>
+        <tr class="class_tr">
+            <td>4</td>
+            <td>Cherokee Sporty 2.5 M/T</td>
+            <td>2500</td>
+            <td>Rp. 115.000.000,00</td>
+        </tr>
+    </table>
+</body>
+</html>
